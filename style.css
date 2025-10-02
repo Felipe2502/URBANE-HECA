@@ -1,0 +1,93 @@
+* {
+    padding: 0;
+    margin: 0;
+    --primary-color1: #666666;
+    --primary-color2: #006c00;
+    --primary-color3: #f9feff;
+}
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    background-image: url('img/21_URBANE-BARRA-RIO18_06-PRACA-ORLA-PARQUE-copy-scaled.jpg');
+}
+
+.container {
+    text-align: center;
+}
+
+img {
+    max-width: 240px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+h2 {
+    position: relative;
+    right: 12%;
+    line-height: 6.0;
+    color: var(--primary-color3);
+}
+
+h1 {
+    padding-right: 11%;
+    margin: -48px 0px;
+    color: var(--primary-color3);
+}
+
+a {
+    line-height: 11.5;
+    padding-right: 154px;
+    text-decoration: none;
+}
+
+.cadastro {
+    position: relative;
+    right: 10%;
+}
+
+input {
+    display: flex;
+    flex-direction: column;
+    margin: -69px 427px;
+    max-width: 500px;
+    width: 440px;
+    height: 31px;
+}
+
+.inputmode {
+    display: flex;
+    flex-direction: column;
+    margin: 90px 427px;
+}
+
+#acesso {
+    position: relative;
+    left: 2%;
+    text-decoration: none;
+    color: var(--primary-color3);
+    font-weight: bold;
+    font-size: 12pt;
+}
+
+.senha {
+    position: relative;
+    color: var(--primary-color3);
+    text-decoration: none;
+    font-size: 12pt;
+    font-weight: bold;
+    left: 5%;
+}
+
+button {
+    background-color: var(--primary-color2);
+    position: absolute;
+    cursor: pointer;
+    max-width: 500px;
+    width: 440px;
+    height: 44px;
+    margin: 120px -523px;
+    border: none;
+    color: var(--primary-color3);
+    border-radius: 7px;
+}
